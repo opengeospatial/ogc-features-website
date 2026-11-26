@@ -69,13 +69,13 @@ jobs:
         path: sbom.spdx.*
         retention-days: 30
     - name: Normalize SBOM timestamp
-      if: github.event_name == 'push' && github.ref == 'refs/heads/full-refactor'
+      if: github.event_name == 'push' && github.ref == 'refs/heads/master'
       run: |
         # SPDX records a generation timestamp; pin it so consecutive runs
         # produce byte-identical SBOMs and the commit below is idempotent.
         sed -i -E 's/"created": "[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9:.Z-]+"/"created": "0000-00-00T00:00:00Z"/' sbom.spdx.json
     - name: Commit SBOM to repository
-      if: github.event_name == 'push' && github.ref == 'refs/heads/full-refactor'
+      if: github.event_name == 'push' && github.ref == 'refs/heads/master'
       run: |
         git config user.name "github-actions[bot]"
         git config user.email "github-actions[bot]@users.noreply.github.com"
