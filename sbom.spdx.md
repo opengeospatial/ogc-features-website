@@ -150,7 +150,7 @@
 | with | 7.0.2 | pkg:npm/with@7.0.2 |
 | wrap-ansi | 7.0.0 | pkg:npm/wrap-ansi@7.0.0 |
 | wrappy | 1.0.2 | pkg:npm/wrappy@1.0.2 |
-| ws | 8.21.3 | pkg:npm/ws@8.21.3 |
+| ws | 8.23.2 | pkg:npm/ws@8.23.2 |
 | y18n | 5.0.8 | pkg:npm/y18n@5.0.8 |
 | yargs | 16.2.0 | pkg:npm/yargs@16.2.0 |
 | yargs-parser | 20.2.9 | pkg:npm/yargs-parser@20.2.9 |

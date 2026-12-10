@@ -3,7 +3,7 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": ".",
-  "documentNamespace": "http://trivy.dev/repository/.-2c14a4ef-6040-466a-8311-953efbf5a6a2",
+  "documentNamespace": "http://trivy.dev/repository/.-a4aff234-bd33-44a6-9490-59e313e79ce1",
   "creationInfo": {
     "creators": [
       "Organization: aquasecurity",
@@ -23,13 +23,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "Class: lang-pkgs"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "Type: npm"
         }
@@ -56,13 +56,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: @babel/code-frame@7.27.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -89,13 +89,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: @babel/helper-string-parser@7.27.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -122,13 +122,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: @babel/helper-validator-identifier@7.27.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -155,13 +155,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: @babel/parser@7.28.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -188,13 +188,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: @babel/runtime@7.27.6"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -221,13 +221,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: @babel/types@7.28.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -254,13 +254,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: @popperjs/core@2.11.8"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -287,13 +287,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: @types/normalize-package-data@2.4.4"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -320,13 +320,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: acorn@7.4.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -353,13 +353,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: ansi-regex@5.0.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -386,13 +386,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: ansi-styles@4.3.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -419,13 +419,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: anymatch@3.1.3"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -452,13 +452,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: asap@2.0.6"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -485,13 +485,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: assert-never@1.4.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -518,13 +518,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: autoprefixer@10.2.6"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -551,13 +551,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: babel-walk@3.0.0-canary-5"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -584,13 +584,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: balanced-match@1.0.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -617,13 +617,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: baseline-browser-mapping@2.11.23"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -650,13 +650,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: binary-extensions@2.3.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -683,13 +683,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: bootstrap@5.0.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -716,13 +716,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: brace-expansion@1.1.21"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -749,13 +749,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: braces@3.0.3"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -782,13 +782,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: browserslist@4.28.9"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -815,13 +815,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: call-bind-apply-helpers@1.0.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -848,13 +848,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: call-bound@1.0.4"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -881,13 +881,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: caniuse-lite@1.0.30001810"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -914,13 +914,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: chalk@4.1.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -947,13 +947,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: character-parser@2.2.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -980,13 +980,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: chokidar@3.5.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1013,13 +1013,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: chokidar@4.0.3"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1046,13 +1046,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: cliui@7.0.4"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1079,13 +1079,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: color-convert@2.0.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1112,13 +1112,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: color-name@1.1.4"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1145,13 +1145,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: colorette@1.4.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1178,13 +1178,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: concat-map@0.0.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1211,13 +1211,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: concurrently@6.2.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1244,13 +1244,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: constantinople@4.0.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1277,13 +1277,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: date-fns@2.30.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1310,13 +1310,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: doctypes@1.1.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1343,13 +1343,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: dunder-proto@1.0.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1376,13 +1376,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: electron-to-chromium@1.5.428"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1409,13 +1409,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: emoji-regex@8.0.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1442,13 +1442,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: error-ex@1.3.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1475,13 +1475,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: es-define-property@1.0.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1508,13 +1508,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: es-errors@1.3.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1541,13 +1541,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: es-object-atoms@1.1.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1574,13 +1574,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: escalade@3.2.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1607,13 +1607,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: fill-range@7.1.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1640,13 +1640,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: fraction.js@4.3.7"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1673,13 +1673,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: fs.realpath@1.0.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1706,13 +1706,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: fsevents@2.3.3"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1739,13 +1739,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: function-bind@1.1.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1772,13 +1772,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: get-caller-file@2.0.5"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1805,13 +1805,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: get-intrinsic@1.3.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1838,13 +1838,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: get-proto@1.0.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1871,13 +1871,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: glob@7.2.3"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1904,13 +1904,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: glob-parent@5.1.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1937,13 +1937,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: gopd@1.2.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -1970,13 +1970,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: has-flag@4.0.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2003,13 +2003,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: has-symbols@1.1.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2036,13 +2036,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: has-tostringtag@1.0.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2069,13 +2069,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: hasown@2.0.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2102,13 +2102,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: hosted-git-info@2.8.9"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2135,13 +2135,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: inflight@1.0.6"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2168,13 +2168,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: inherits@2.0.4"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2201,13 +2201,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: interpret@1.4.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2234,13 +2234,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: is-arrayish@0.2.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2267,13 +2267,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: is-binary-path@2.1.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2300,13 +2300,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: is-core-module@2.16.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2333,13 +2333,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: is-expression@4.0.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2366,13 +2366,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: is-extglob@2.1.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2399,13 +2399,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: is-fullwidth-code-point@3.0.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2432,13 +2432,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: is-glob@4.0.3"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2465,13 +2465,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: is-number@7.0.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2498,13 +2498,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: is-promise@2.2.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2531,13 +2531,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: is-regex@1.2.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2564,13 +2564,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: js-stringify@1.0.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2597,13 +2597,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: js-tokens@4.0.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2630,13 +2630,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: json-parse-even-better-errors@2.3.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2663,13 +2663,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: jstransformer@1.0.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2696,13 +2696,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: lines-and-columns@1.2.4"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2710,7 +2710,7 @@
     },
     {
       "name": "livereload",
-      "SPDXID": "SPDXRef-Package-ab402754a923ef82",
+      "SPDXID": "SPDXRef-Package-716f3f9640f056d",
       "versionInfo": "0.10.3",
       "supplier": "NOASSERTION",
       "downloadLocation": "git+.",
@@ -2729,13 +2729,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: livereload@0.10.3"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2762,13 +2762,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: livereload-js@4.0.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2795,13 +2795,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: lodash@4.18.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2828,13 +2828,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: math-intrinsics@1.1.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2861,13 +2861,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: minimatch@3.1.5"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2894,13 +2894,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: nanoid@3.3.19"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2927,13 +2927,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: node-releases@2.0.55"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2960,13 +2960,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: normalize-package-data@2.5.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -2993,13 +2993,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: normalize-path@3.0.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3026,13 +3026,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: normalize-range@0.1.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3059,13 +3059,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: object-assign@4.1.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3092,13 +3092,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: once@1.4.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3125,13 +3125,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: opts@2.0.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3158,13 +3158,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: parse-json@5.2.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3191,13 +3191,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: path-is-absolute@1.0.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3224,13 +3224,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: path-parse@1.0.7"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3257,13 +3257,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: picocolors@1.1.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3290,13 +3290,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: picomatch@2.3.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3323,13 +3323,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: postcss@8.5.28"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3356,13 +3356,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: postcss-value-parser@4.2.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3389,13 +3389,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: prettier@2.3.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3422,13 +3422,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: promise@7.3.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3455,13 +3455,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: pug@3.0.3"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3488,13 +3488,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: pug-attrs@3.0.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3521,13 +3521,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: pug-code-gen@3.0.3"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3554,13 +3554,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: pug-error@2.1.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3587,13 +3587,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: pug-filters@4.0.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3620,13 +3620,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: pug-lexer@5.0.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3653,13 +3653,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: pug-linker@4.0.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3686,13 +3686,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: pug-load@3.0.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3719,13 +3719,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: pug-parser@6.0.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3752,13 +3752,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: pug-runtime@3.0.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3785,13 +3785,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: pug-strip-comments@2.0.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3818,13 +3818,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: pug-walk@2.0.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3851,13 +3851,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: read-pkg@5.2.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3884,13 +3884,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: readdirp@3.6.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3917,13 +3917,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: readdirp@4.1.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3950,13 +3950,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: rechoir@0.6.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -3983,13 +3983,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: require-directory@2.1.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4016,13 +4016,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: resolve@1.22.10"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4049,13 +4049,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: rxjs@6.6.7"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4082,13 +4082,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: sass@1.35.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4115,13 +4115,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: semver@5.7.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4148,13 +4148,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: shelljs@0.8.5"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4181,13 +4181,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: source-map-js@1.2.4"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4214,13 +4214,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: spawn-command@0.0.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4247,13 +4247,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: spdx-correct@3.2.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4280,13 +4280,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: spdx-exceptions@2.5.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4313,13 +4313,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: spdx-expression-parse@3.0.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4346,13 +4346,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: spdx-license-ids@3.0.21"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4379,13 +4379,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: string-width@4.2.3"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4412,13 +4412,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: strip-ansi@6.0.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4445,13 +4445,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: supports-color@7.2.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4478,13 +4478,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: supports-color@8.1.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4511,13 +4511,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: supports-preserve-symlinks-flag@1.0.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4544,13 +4544,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: to-regex-range@5.0.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4577,13 +4577,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: token-stream@1.0.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4610,13 +4610,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: tree-kill@1.2.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4643,13 +4643,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: tslib@1.14.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4676,13 +4676,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: type-fest@0.6.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4709,13 +4709,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: upath@2.0.1"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4742,13 +4742,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: update-browserslist-db@1.3.3"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4775,13 +4775,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: validate-npm-package-license@3.0.4"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4808,13 +4808,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: void-elements@3.1.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4841,13 +4841,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: with@7.0.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4874,13 +4874,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: wrap-ansi@7.0.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4907,13 +4907,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: wrappy@1.0.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4921,8 +4921,8 @@
     },
     {
       "name": "ws",
-      "SPDXID": "SPDXRef-Package-e591cdd79c178394",
-      "versionInfo": "8.21.3",
+      "SPDXID": "SPDXRef-Package-b39e1ba25e88ac17",
+      "versionInfo": "8.23.2",
       "supplier": "NOASSERTION",
       "downloadLocation": "git+.",
       "filesAnalyzed": false,
@@ -4933,20 +4933,20 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/ws@8.21.3"
+          "referenceLocator": "pkg:npm/ws@8.23.2"
         }
       ],
       "primaryPackagePurpose": "LIBRARY",
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
-          "comment": "PkgID: ws@8.21.3"
+          "comment": "PkgID: ws@8.23.2"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -4973,13 +4973,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: y18n@5.0.8"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -5006,13 +5006,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: yargs@16.2.0"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -5039,13 +5039,13 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgID: yargs-parser@20.2.9"
         },
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "PkgType: npm"
         }
@@ -5062,7 +5062,7 @@
       "annotations": [
         {
           "annotator": "Tool: trivy-0.70.0",
-          "annotationDate": "2026-11-26T12:11:29Z",
+          "annotationDate": "2026-12-10T09:31:07Z",
           "annotationType": "OTHER",
           "comment": "SchemaVersion: 2"
         }
@@ -5102,17 +5102,17 @@
     },
     {
       "spdxElementId": "SPDXRef-Application-6401eeaf7b6ee158",
+      "relatedSpdxElement": "SPDXRef-Package-716f3f9640f056d",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-6401eeaf7b6ee158",
       "relatedSpdxElement": "SPDXRef-Package-790891fefbbadcf7",
       "relationshipType": "CONTAINS"
     },
     {
       "spdxElementId": "SPDXRef-Application-6401eeaf7b6ee158",
       "relatedSpdxElement": "SPDXRef-Package-7ea23e7a0803b7dd",
-      "relationshipType": "CONTAINS"
-    },
-    {
-      "spdxElementId": "SPDXRef-Application-6401eeaf7b6ee158",
-      "relatedSpdxElement": "SPDXRef-Package-ab402754a923ef82",
       "relationshipType": "CONTAINS"
     },
     {
@@ -5541,6 +5541,26 @@
       "relationshipType": "DEPENDS_ON"
     },
     {
+      "spdxElementId": "SPDXRef-Package-716f3f9640f056d",
+      "relatedSpdxElement": "SPDXRef-Package-3b7f1641087eaa8e",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-716f3f9640f056d",
+      "relatedSpdxElement": "SPDXRef-Package-4818dc41bfdcc340",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-716f3f9640f056d",
+      "relatedSpdxElement": "SPDXRef-Package-6c69448d7ce06d2c",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-716f3f9640f056d",
+      "relatedSpdxElement": "SPDXRef-Package-b39e1ba25e88ac17",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
       "spdxElementId": "SPDXRef-Package-790891fefbbadcf7",
       "relatedSpdxElement": "SPDXRef-Package-3f60f4ea11c8076a",
       "relationshipType": "DEPENDS_ON"
@@ -5723,26 +5743,6 @@
     {
       "spdxElementId": "SPDXRef-Package-a829639f9cd61434",
       "relatedSpdxElement": "SPDXRef-Package-ea65ac811ec735d1",
-      "relationshipType": "DEPENDS_ON"
-    },
-    {
-      "spdxElementId": "SPDXRef-Package-ab402754a923ef82",
-      "relatedSpdxElement": "SPDXRef-Package-3b7f1641087eaa8e",
-      "relationshipType": "DEPENDS_ON"
-    },
-    {
-      "spdxElementId": "SPDXRef-Package-ab402754a923ef82",
-      "relatedSpdxElement": "SPDXRef-Package-4818dc41bfdcc340",
-      "relationshipType": "DEPENDS_ON"
-    },
-    {
-      "spdxElementId": "SPDXRef-Package-ab402754a923ef82",
-      "relatedSpdxElement": "SPDXRef-Package-6c69448d7ce06d2c",
-      "relationshipType": "DEPENDS_ON"
-    },
-    {
-      "spdxElementId": "SPDXRef-Package-ab402754a923ef82",
-      "relatedSpdxElement": "SPDXRef-Package-e591cdd79c178394",
       "relationshipType": "DEPENDS_ON"
     },
     {
